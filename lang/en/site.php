@@ -119,7 +119,7 @@ return [
             'title' => 'Tool & Die',
             'category' => 'Precision Tooling',
             'description' => 'In-house tooling design and fabrication with CNC WireCut, NC EDM, and grinding capabilities for short lead times.',
-            'image' => '/images/facilities/sodick-vz500L.png',
+            'image' => '/images/facilities/sodick-vz500L.PNG',
         ],
         [
             'title' => 'Welding',
@@ -131,7 +131,7 @@ return [
             'title' => 'Assembly',
             'category' => 'Value-Added Service',
             'description' => 'Mechanical assembly including tapping, reverting, and high precision quality control to provide comprehensive service to customers.',
-            'image' => '/images/facilities/eko-esii2508-sheet-metal-bending-machine.png',
+            'image' => '/images/facilities/measuring-projector-cpj-3015.PNG',
         ],
     ],
 
@@ -271,7 +271,7 @@ return [
                 'High end Die set are supported from Singapore & Malaysia.',
                 'We also produce prototype for our customer before proceeding with mass production tooling if required.',
             ],
-            'image' => '/images/facilities/brother-hi-tap-bto-263.png',
+            'image' => '/images/facilities/brother-hi-tap-bto-263.PNG',
         ],
         [
             'key' => 'measurement-equipment',
@@ -287,7 +287,7 @@ return [
                 'Micrometer',
                 'Regular calibration is carried out for all QA equipment to ensure accuracy both internally and externally.',
             ],
-            'image' => '/images/facilities/measuring-projector-cpj-3015.png',
+            'image' => '/images/facilities/measuring-projector-cpj-3015.PNG',
         ],
     ],
 
